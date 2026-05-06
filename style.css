@@ -591,78 +591,85 @@ a {
 }
 
 /* ----------------------------------------------------------------
-   10. GALLERY
+   10. GALLERY — Polaroid / Scattered aesthetic
    ---------------------------------------------------------------- */
+#gallery {
+  background: linear-gradient(160deg, #f9ede9 0%, #fdf5f0 60%, #f5e6df 100%);
+}
+
 .gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  grid-auto-rows: 230px;
-  gap: 0.85rem;
+  columns: 4 200px;
+  column-gap: 1.2rem;
   max-width: var(--max-width);
   margin: 0 auto;
 }
 
+/* Polaroid card */
 .gallery-item {
-  overflow: hidden;
-  border-radius: 12px;
-  position: relative;
+  break-inside: avoid;
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 1.2rem;
+  background: #fffdf9;
+  padding: 10px 10px 44px;
+  box-shadow:
+    2px 4px 14px rgba(0, 0, 0, 0.14),
+    0 1px 3px rgba(0, 0, 0, 0.08);
   cursor: pointer;
-  background: linear-gradient(135deg, var(--rose-gold), var(--deep-wine));
+  position: relative;
+  transition: transform 0.35s var(--ease),
+              box-shadow 0.35s var(--ease);
 }
 
-.gallery-item--tall {
-  grid-row: span 2;
+/* Scattered rotation — every card slightly different */
+.gallery-item:nth-child(6n+1) { transform: rotate(-2.6deg); }
+.gallery-item:nth-child(6n+2) { transform: rotate(1.8deg);  }
+.gallery-item:nth-child(6n+3) { transform: rotate(-0.9deg); }
+.gallery-item:nth-child(6n+4) { transform: rotate(2.9deg);  }
+.gallery-item:nth-child(6n+5) { transform: rotate(-2.1deg); }
+.gallery-item:nth-child(6n+6) { transform: rotate(1.2deg);  }
+
+.gallery-item:hover {
+  transform: rotate(0deg) scale(1.05) translateY(-4px);
+  box-shadow:
+    6px 18px 40px rgba(0, 0, 0, 0.22),
+    0 2px 8px rgba(183, 110, 121, 0.15);
+  z-index: 10;
 }
 
 .gallery-item img {
   width: 100%;
-  height: 100%;
+  display: block;
   object-fit: cover;
-  transition: transform 0.55s var(--ease);
+  transition: filter 0.35s var(--ease);
 }
 
 .gallery-item:hover img {
-  transform: scale(1.06);
+  filter: brightness(1.04) saturate(1.08);
 }
 
-/* Fallback shown when photo file is missing */
-.gallery-item.photo-placeholder {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(135deg, var(--rose-gold), var(--dark-wine));
-}
+/* Portrait photos (3:4) */
+.gallery-item--portrait img  { aspect-ratio: 3 / 4; }
+/* Landscape photos (4:3) */
+.gallery-item--landscape img { aspect-ratio: 4 / 3; }
 
-.gallery-item.photo-placeholder::after {
-  content: '📷\A Add your photo';
-  white-space: pre;
+/* Polaroid caption below the photo */
+.gallery-caption {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.8rem;
+  color: var(--text-mid);
   text-align: center;
-  color: rgba(255, 255, 255, 0.7);
-  font-size: 2rem;
-  line-height: 1.6;
-}
-
-.gallery-overlay {
   position: absolute;
-  inset: 0;
-  background: linear-gradient(to top, rgba(114, 47, 55, 0.85) 0%, transparent 60%);
-  opacity: 0;
-  transition: opacity var(--t) var(--ease);
-  display: flex;
-  align-items: flex-end;
-  padding: 1rem 1.2rem;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 6px 8px 10px;
+  line-height: 1.3;
 }
 
-.gallery-item:hover .gallery-overlay {
-  opacity: 1;
-}
-
-.gallery-overlay span {
-  color: var(--white);
-  font-size: 0.88rem;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-}
+@media (max-width: 900px) { .gallery-grid { columns: 3 160px; } }
+@media (max-width: 580px) { .gallery-grid { columns: 2 140px; } }
 
 /* Lightbox */
 #lightbox-overlay {
@@ -865,6 +872,68 @@ a {
   color: var(--rose-gold);
   display: block;
   margin-top: 0.4rem;
+}
+
+/* Language tabs */
+.letter-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  justify-content: center;
+}
+
+.letter-tab {
+  padding: 0.55rem 1.6rem;
+  border: 2px solid var(--rose-gold);
+  border-radius: 50px;
+  background: transparent;
+  color: var(--rose-gold);
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: background var(--t), color var(--t);
+}
+
+.letter-tab.active {
+  background: var(--rose-gold);
+  color: var(--white);
+}
+
+.letter-tab:hover:not(.active) {
+  background: rgba(183, 110, 121, 0.1);
+}
+
+/* Amharic letter uses Ethiopic font */
+.letter-amharic {
+  font-family: 'Noto Serif Ethiopic', serif;
+  line-height: 32px;
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 31px,
+    rgba(183, 110, 121, 0.07) 31px,
+    rgba(183, 110, 121, 0.07) 32px
+  );
+}
+
+.letter-amharic .letter-salutation {
+  font-family: 'Noto Serif Ethiopic', serif;
+}
+
+.letter-amharic .letter-signature {
+  font-family: 'Noto Serif Ethiopic', serif;
+  font-style: normal;
+}
+
+/* Tab fade transition */
+.letter-paper {
+  animation: fadeTab 0.35s ease both;
+}
+
+@keyframes fadeTab {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
 /* ----------------------------------------------------------------

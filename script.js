@@ -7,7 +7,7 @@
 // ----------------------------------------------------------------
 const CONFIG = {
   // CUSTOMIZE: Set to the actual wedding date (YYYY-MM-DD)
-  weddingDate: new Date('1995-06-15'),
+  weddingDate: new Date('2006-05-06'),
 
   // CUSTOMIZE: Replace with your parents' first names
   personOneName: 'Mom',
@@ -181,14 +181,15 @@ function initLightbox() {
     currentIndex = (index + items.length) % items.length;
     const item      = items[currentIndex];
     const sourceImg = item.querySelector('img');
-    const caption   = item.querySelector('.gallery-overlay span');
 
-    // Only open lightbox if the item has a real loaded image
-    if (!sourceImg || item.classList.contains('photo-placeholder')) return;
+    if (!sourceImg) return;
 
     imgEl.src = sourceImg.src;
     imgEl.alt = sourceImg.alt;
-    captEl.textContent = caption ? caption.textContent : '';
+    // Caption from data-caption attribute or the .gallery-caption text
+    captEl.textContent = item.dataset.caption
+      || item.querySelector('.gallery-caption')?.textContent
+      || '';
 
     lightbox.classList.add('active');
     overlay.classList.add('active');
@@ -276,7 +277,47 @@ function initNavbar() {
 
 
 // ================================================================
-// 6. FOOTER YEAR
+// 6. BILINGUAL LETTER TABS
+// ================================================================
+function initLetterTabs() {
+  const tabs  = document.querySelectorAll('.letter-tab');
+  const enEl  = document.getElementById('letter-en');
+  const amEl  = document.getElementById('letter-am');
+
+  if (!tabs.length || !enEl || !amEl) return;
+
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const lang = tab.dataset.lang;
+
+      // Update tab active state
+      tabs.forEach((t) => {
+        t.classList.toggle('active', t === tab);
+        t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+      });
+
+      // Swap visible letter with fade
+      if (lang === 'en') {
+        amEl.hidden = true;
+        enEl.hidden = false;
+        // Re-trigger animation
+        enEl.style.animation = 'none';
+        enEl.offsetHeight; // force reflow
+        enEl.style.animation = '';
+      } else {
+        enEl.hidden = true;
+        amEl.hidden = false;
+        amEl.style.animation = 'none';
+        amEl.offsetHeight;
+        amEl.style.animation = '';
+      }
+    });
+  });
+}
+
+
+// ================================================================
+// 7. FOOTER YEAR
 // ================================================================
 function initFooterYear() {
   const el = document.getElementById('footer-year');
@@ -291,6 +332,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeartParticles();
   initCounters();
   initScrollAnimations();
+  initLetterTabs();
   initLightbox();
   initNavbar();
   initFooterYear();

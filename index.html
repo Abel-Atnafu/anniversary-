@@ -7,7 +7,7 @@
   <title>Mom &amp; Dad — Happy Anniversary ♥</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&family=Noto+Serif+Ethiopic:wght@400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -19,7 +19,6 @@
     <ul class="nav-links">
       <li><a href="#hero">Home</a></li>
       <li><a href="#stats">Our Numbers</a></li>
-      <li><a href="#timeline">Our Story</a></li>
       <li><a href="#gallery">Photos</a></li>
       <li><a href="#memories">Memories</a></li>
       <li><a href="#letter">A Letter</a></li>
@@ -73,76 +72,6 @@
     </div>
   </section>
 
-  <!-- ===================== TIMELINE ===================== -->
-  <section id="timeline" class="section-padding section-alt">
-    <div class="section-header">
-      <h2>Our Story</h2>
-      <div class="section-divider"></div>
-      <p class="section-subtitle">The moments that made your love legendary.</p>
-    </div>
-
-    <div class="timeline-container">
-
-      <!-- CUSTOMIZE: Replace these with your parents' real milestones -->
-      <div class="timeline-item" data-animate="fade-right">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content">
-          <span class="timeline-date">The Beginning</span>
-          <h3>The First Meeting</h3>
-          <p>They say some things are written in the stars. This was one of them — the moment your eyes first met and something shifted in the universe.</p>
-        </div>
-      </div>
-
-      <div class="timeline-item" data-animate="fade-left">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content">
-          <span class="timeline-date">A Little Later</span>
-          <h3>The First Date</h3>
-          <p>A quiet evening, nervous laughs, and the slow realization that something extraordinary had just begun. Neither of you wanted it to end.</p>
-        </div>
-      </div>
-
-      <div class="timeline-item" data-animate="fade-right">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content">
-          <!-- CUSTOMIZE: Add your parents' actual wedding date -->
-          <span class="timeline-date">The Big Day</span>
-          <h3>The Wedding</h3>
-          <p>The day you promised each other forever — dressed up, surrounded by everyone who loved you, hearts so full they could burst. You meant every word.</p>
-        </div>
-      </div>
-
-      <div class="timeline-item" data-animate="fade-left">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content">
-          <span class="timeline-date">Building a Home</span>
-          <h3>A New Chapter</h3>
-          <p>A new home, new routines, a shared life taking shape. Every little thing — choosing paint colors, cooking together, getting lost on road trips — became part of your story.</p>
-        </div>
-      </div>
-
-      <div class="timeline-item" data-animate="fade-right">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content">
-          <!-- CUSTOMIZE: If you want to add a milestone about children, add here -->
-          <span class="timeline-date">Growing Together</span>
-          <h3>Family</h3>
-          <p>Your family grew. Your love, somehow, grew even more. You became not just partners but the beating heart of something much bigger than yourselves.</p>
-        </div>
-      </div>
-
-      <div class="timeline-item" data-animate="fade-left">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content">
-          <span class="timeline-date">Today</span>
-          <h3>Still Going Strong</h3>
-          <p>Still holding hands. Still laughing at the same old jokes. Still choosing each other, every single morning. The best is yet to come.</p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
   <!-- ===================== GALLERY ===================== -->
   <section id="gallery" class="section-padding">
     <div class="section-header">
@@ -153,88 +82,64 @@
 
     <div class="gallery-grid">
 
-      <div class="gallery-item gallery-item--tall" data-animate="fade-up">
-        <img src="assets/photos/photo-1.jpg"
-             alt="A night to remember — dressed to perfection"
-             loading="lazy" />
-        <div class="gallery-overlay"><span>A night to remember</span></div>
+      <div class="gallery-item gallery-item--portrait" data-caption="A night to remember ♥">
+        <img src="assets/photos/photo-1.jpg" alt="A night to remember" loading="lazy" />
+        <p class="gallery-caption">A night to remember ♥</p>
       </div>
 
-      <div class="gallery-item" data-animate="fade-up">
-        <img src="assets/photos/photo-2.jpg"
-             alt="Wearing their roots with pride — traditional habesha"
-             loading="lazy" />
-        <div class="gallery-overlay"><span>Wearing their roots with pride</span></div>
+      <div class="gallery-item gallery-item--portrait" data-caption="Wearing their roots with pride">
+        <img src="assets/photos/photo-2.jpg" alt="Traditional habesha — together" loading="lazy" />
+        <p class="gallery-caption">Wearing their roots with pride</p>
       </div>
 
-      <div class="gallery-item" data-animate="fade-up">
-        <img src="assets/photos/photo-3.jpg"
-             alt="A quiet moment outdoors in traditional white"
-             loading="lazy" />
-        <div class="gallery-overlay"><span>Rooted in tradition</span></div>
+      <div class="gallery-item gallery-item--portrait" data-caption="Rooted in tradition">
+        <img src="assets/photos/photo-3.jpg" alt="Outdoor — traditional white" loading="lazy" />
+        <p class="gallery-caption">Rooted in tradition</p>
       </div>
 
-      <div class="gallery-item gallery-item--tall" data-animate="fade-up">
-        <img src="assets/photos/photo-4.jpg"
-             alt="At home — with their wedding portrait watching over them"
-             loading="lazy" />
-        <div class="gallery-overlay"><span>Where it all began</span></div>
+      <div class="gallery-item gallery-item--portrait" data-caption="Where it all began">
+        <img src="assets/photos/photo-4.jpg" alt="Home — wedding portrait behind them" loading="lazy" />
+        <p class="gallery-caption">Where it all began</p>
       </div>
 
-      <div class="gallery-item" data-animate="fade-up">
-        <img src="assets/photos/photo-5.jpg"
-             alt="Dressed in white — always a team"
-             loading="lazy" />
-        <div class="gallery-overlay"><span>Always a team</span></div>
+      <div class="gallery-item gallery-item--portrait" data-caption="Always a team">
+        <img src="assets/photos/photo-5.jpg" alt="Dressed in white" loading="lazy" />
+        <p class="gallery-caption">Always a team</p>
       </div>
 
-      <div class="gallery-item" data-animate="fade-up">
-        <img src="assets/photos/photo-6.jpg"
-             alt="Elegant afternoon together"
-             loading="lazy" />
-        <div class="gallery-overlay"><span>Every day, a celebration</span></div>
+      <div class="gallery-item gallery-item--portrait" data-caption="Every day, a celebration">
+        <img src="assets/photos/photo-6.jpg" alt="Elegant afternoon" loading="lazy" />
+        <p class="gallery-caption">Every day, a celebration</p>
       </div>
 
-      <div class="gallery-item gallery-item--tall" data-animate="fade-up">
-        <img src="assets/photos/photo-7.jpg"
-             alt="A toast — to love, laughter, and a life well lived"
-             loading="lazy" />
-        <div class="gallery-overlay"><span>Here&rsquo;s to forever</span></div>
+      <div class="gallery-item gallery-item--landscape" data-caption="Here's to forever 🥂">
+        <img src="assets/photos/photo-7.jpg" alt="Wine toast at dinner" loading="lazy" />
+        <p class="gallery-caption">Here&rsquo;s to forever 🥂</p>
       </div>
 
-      <div class="gallery-item" data-animate="fade-up">
-        <img src="assets/photos/photo-8.jpg"
-             alt="Sunny day out together"
-             loading="lazy" />
-        <div class="gallery-overlay"><span>Sunshine &amp; each other</span></div>
+      <div class="gallery-item gallery-item--portrait" data-caption="Sunshine & each other">
+        <img src="assets/photos/photo-8.jpg" alt="Sunny day out" loading="lazy" />
+        <p class="gallery-caption">Sunshine &amp; each other</p>
       </div>
 
-      <div class="gallery-item" data-animate="fade-up">
-        <img src="assets/photos/photo-9.jpg"
-             alt="Celebrating with flowers — love in bloom"
-             loading="lazy" />
-        <div class="gallery-overlay"><span>Love in bloom</span></div>
+      <div class="gallery-item gallery-item--portrait" data-caption="Love in bloom 🌹">
+        <img src="assets/photos/photo-9.jpg" alt="Flower bouquets, smiling" loading="lazy" />
+        <p class="gallery-caption">Love in bloom 🌹</p>
       </div>
 
-      <div class="gallery-item" data-animate="fade-up">
-        <img src="assets/photos/photo-10.jpg"
-             alt="A family birthday — where it all started"
-             loading="lazy" />
-        <div class="gallery-overlay"><span>The early days</span></div>
+      <div class="gallery-item gallery-item--landscape" data-caption="The early days — where it started">
+        <img src="assets/photos/photo-10.jpg" alt="Family birthday party" loading="lazy" />
+        <p class="gallery-caption">The early days</p>
       </div>
 
-      <div class="gallery-item gallery-item--tall" data-animate="fade-up">
-        <img src="assets/photos/photo-11.jpg"
-             alt="Simply radiant"
-             loading="lazy" />
-        <div class="gallery-overlay"><span>Simply radiant</span></div>
+      <div class="gallery-item gallery-item--portrait" data-caption="Simply radiant ✨">
+        <img src="assets/photos/photo-11.jpg" alt="Simply radiant" loading="lazy" />
+        <p class="gallery-caption">Simply radiant ✨</p>
       </div>
 
-      <div class="gallery-item" data-animate="fade-up">
-        <img src="assets/photos/photo-12.jpg"
-             alt="Graceful as ever"
-             loading="lazy" />
-        <div class="gallery-overlay"><span>Graceful as ever</span></div>
+      <div class="gallery-item gallery-item--portrait" data-caption="Graceful as ever">
+        <img src="assets/photos/photo-12.jpg" alt="Graceful as ever" loading="lazy" />
+        <p class="gallery-caption">Graceful as ever</p>
       </div>
 
     </div>
@@ -309,27 +214,56 @@
     </div>
 
     <div class="letter-wrapper" data-animate="fade-up">
-      <div class="letter-paper">
-        <!-- CUSTOMIZE: Replace "Mom & Dad" with actual names if you like -->
+
+      <!-- Language toggle tabs -->
+      <div class="letter-tabs" role="tablist">
+        <button class="letter-tab active" role="tab" data-lang="en" aria-selected="true">English</button>
+        <button class="letter-tab" role="tab" data-lang="am" aria-selected="false">አማርኛ</button>
+      </div>
+
+      <!-- English letter -->
+      <div class="letter-paper" id="letter-en">
         <p class="letter-salutation">Dear Mom &amp; Dad,</p>
 
-        <!-- CUSTOMIZE: Replace all these paragraphs with your real, personal letter -->
-        <p>There are things I have known my whole life without ever being told: that home is wherever you are, that love is patient and stubborn and funny all at once, and that the two of you together are the best thing I have ever had the privilege of witnessing.</p>
+        <!-- CUSTOMIZE: Replace these paragraphs with your own words -->
+        <p>Twenty years. Twenty years of choosing each other &mdash; through every joy and every storm, through quiet evenings and loud celebrations, through everything life has thrown your way. That is not ordinary. That is extraordinary.</p>
 
-        <p>I have watched you hold hands across dinner tables, argue over the thermostat, and dance in the kitchen when you thought no one was watching. I was always watching. And every single time, I thought to myself: <em>that is what I want. That is what love is supposed to look like.</em></p>
+        <p>Growing up, I learned what love looks like by watching the two of you. Not from anything you said &mdash; but from the way Dad still holds the door open, the way Mom still laughs at his jokes after all this time, the way you still reach for each other without thinking.</p>
 
-        <p>You never just told me what love means. You showed me, every day, in a thousand ordinary ways. In the way Dad still opens the door. In the way Mom still laughs at his jokes. In the way you still reach for each other without thinking.</p>
+        <p>I have watched you dance in the kitchen when you thought no one was looking. I was always looking. And every time I thought: <em>that is what I want. That is what forever is supposed to feel like.</em></p>
 
-        <p>Thank you. For everything you built. For everything you gave. For showing me that forever is not just a word people say at weddings &mdash; it&rsquo;s something you choose again, quietly, every single morning.</p>
+        <p>You gave me a home. You gave me a picture of love that I will carry for the rest of my life. Thank you &mdash; for every ordinary morning, every shared meal, every quiet moment that added up to something beautifully whole.</p>
 
-        <p>Happy Anniversary. I love you more than I know how to say.</p>
+        <p>Happy 20th Anniversary. I love you more than words can hold.</p>
 
         <p class="letter-closing">
           With all my heart,<br />
-          <!-- CUSTOMIZE: Add your name here -->
+          <!-- CUSTOMIZE: Replace with your name -->
           <span class="letter-signature">[Your Name]</span>
         </p>
       </div>
+
+      <!-- Amharic letter -->
+      <div class="letter-paper letter-amharic" id="letter-am" hidden>
+        <p class="letter-salutation">ውድ እናቴ እና አባቴ፣</p>
+
+        <p>ሃያ ዓመታት። ሃያ ዓመታት አብራቸሁ ቆምናቸሁ &mdash; በደስታ ጊዜም ሆነ በከባድ ሰዓት፣ በጸጥታ ምሽቶቻቸሁ፣ በድምፅ ሙሉ ክብረ-ደስቶቻቸሁ። ይህ ተራ ጉዳይ አይደለም። ይህ ታላቅ ወኔ ነው &mdash; ታላቅ ፍቅር ነው።</p>
+
+        <p>ስለ ፍቅር ምን ማለት እንደሆነ ከልጅነቴ ጀምሮ ሳምር ሳምር ተምሬዋለሁ &mdash; ቃላት ሳይሆን፣ ተግባር ሲሆን። አባቴ ደጁን ሲከፍቱ፣ እናቴ ሲስቁ፣ ሁለታቸሁ ቁርስ ሲቀምጡ &mdash; ያን ጊዜ ፍቅር ምን ማለት እንደሆነ ተረዳሁ።</p>
+
+        <p>ማንም እንደሌለ ሲስሙ ስናያቸሁ፣ ሁልጊዜ ስናይ ነበር። እናም በሳቸሁ ቤት እያደርኩ <em>ይህ ነው የምፈልጉት፣ ፍቅር ይህ ነው!</em> ብዬ አስቤ ነበር።</p>
+
+        <p>ቤቴ ሰጥናቸሁ። ምሳሌ ሰጥናቸሁ። ስጦታቸሁ ዕድሜ ሙሉ አብሮኝ ይሆናል &mdash; ሃያ ዓመት ለሆነ ጥምረታቸሁ ከልብ አመሰግናቸሁ።</p>
+
+        <p>መልካም ሃያኛ ዓመተ-ጋብቻ ይሁናቸሁ። ከቃላት በላይ እወዳቸሁ።</p>
+
+        <p class="letter-closing">
+          በፍቅር ሁሉ፣<br />
+          <!-- CUSTOMIZE: Replace with your name -->
+          <span class="letter-signature">[ስምዎ]</span>
+        </p>
+      </div>
+
     </div>
   </section>
 
