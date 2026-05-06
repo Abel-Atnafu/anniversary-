@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- CUSTOMIZE: Change the title to your parents' names -->
+  <title>Mom &amp; Dad — Happy Anniversary ♥</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="navbar">
+    <!-- CUSTOMIZE: Change initials or names -->
+    <div class="nav-logo">M &amp; D</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#stats">Our Numbers</a></li>
+      <li><a href="#timeline">Our Story</a></li>
+      <li><a href="#gallery">Photos</a></li>
+      <li><a href="#memories">Memories</a></li>
+      <li><a href="#letter">A Letter</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero">
+    <div id="hearts-container" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <p class="hero-prelude">A celebration of</p>
+      <!-- CUSTOMIZE: Replace with your parents' first names -->
+      <h1 class="hero-names">Mom <span class="ampersand">&amp;</span> Dad</h1>
+      <p class="hero-tagline">
+        <!-- CUSTOMIZE: Update the year -->
+        Together since <span id="wedding-year">1995</span> &mdash;
+        <em>still the greatest love story I know.</em>
+      </p>
+      <a href="#stats" class="hero-cta">Celebrate with us ↓</a>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">&#8595;</div>
+  </section>
+
+  <!-- ===================== STATS ===================== -->
+  <section id="stats" class="section-padding">
+    <div class="section-header">
+      <h2>By the Numbers</h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle">Every single day, a gift.</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card" data-animate="fade-up">
+        <span class="stat-number" id="stat-years">0</span>
+        <p class="stat-label">Years Together</p>
+      </div>
+      <div class="stat-card" data-animate="fade-up" style="animation-delay:0.1s">
+        <span class="stat-number" id="stat-months">0</span>
+        <p class="stat-label">Months of Love</p>
+      </div>
+      <div class="stat-card" data-animate="fade-up" style="animation-delay:0.2s">
+        <span class="stat-number" id="stat-days">0</span>
+        <p class="stat-label">Days Side by Side</p>
+      </div>
+      <div class="stat-card" data-animate="fade-up" style="animation-delay:0.3s">
+        <span class="stat-number" id="stat-forever">&#8734;</span>
+        <p class="stat-label">Reasons I&rsquo;m Grateful</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TIMELINE ===================== -->
+  <section id="timeline" class="section-padding section-alt">
+    <div class="section-header">
+      <h2>Our Story</h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle">The moments that made your love legendary.</p>
+    </div>
+
+    <div class="timeline-container">
+
+      <!-- CUSTOMIZE: Replace these with your parents' real milestones -->
+      <div class="timeline-item" data-animate="fade-right">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">The Beginning</span>
+          <h3>The First Meeting</h3>
+          <p>They say some things are written in the stars. This was one of them — the moment your eyes first met and something shifted in the universe.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-animate="fade-left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">A Little Later</span>
+          <h3>The First Date</h3>
+          <p>A quiet evening, nervous laughs, and the slow realization that something extraordinary had just begun. Neither of you wanted it to end.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-animate="fade-right">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <!-- CUSTOMIZE: Add your parents' actual wedding date -->
+          <span class="timeline-date">The Big Day</span>
+          <h3>The Wedding</h3>
+          <p>The day you promised each other forever — dressed up, surrounded by everyone who loved you, hearts so full they could burst. You meant every word.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-animate="fade-left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Building a Home</span>
+          <h3>A New Chapter</h3>
+          <p>A new home, new routines, a shared life taking shape. Every little thing — choosing paint colors, cooking together, getting lost on road trips — became part of your story.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-animate="fade-right">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <!-- CUSTOMIZE: If you want to add a milestone about children, add here -->
+          <span class="timeline-date">Growing Together</span>
+          <h3>Family</h3>
+          <p>Your family grew. Your love, somehow, grew even more. You became not just partners but the beating heart of something much bigger than yourselves.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-animate="fade-left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Today</span>
+          <h3>Still Going Strong</h3>
+          <p>Still holding hands. Still laughing at the same old jokes. Still choosing each other, every single morning. The best is yet to come.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section id="gallery" class="section-padding">
+    <div class="section-header">
+      <h2>A Life in Pictures</h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle">Every photo tells a chapter of your story.</p>
+    </div>
+
+    <!-- CUSTOMIZE: Replace src paths with your real photos. Add/remove .gallery-item blocks as needed.
+         Add class "gallery-item--tall" to any item you want taller (portrait orientation works best).
+         Update the alt text and caption for each photo. -->
+    <div class="gallery-grid">
+
+      <div class="gallery-item gallery-item--tall" data-animate="fade-up">
+        <img src="assets/photos/photo-1.jpg"
+             alt="Photo 1 — add a description here"
+             loading="lazy"
+             onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')" />
+        <div class="gallery-overlay"><span>Add your caption here</span></div>
+      </div>
+
+      <div class="gallery-item" data-animate="fade-up">
+        <img src="assets/photos/photo-2.jpg"
+             alt="Photo 2"
+             loading="lazy"
+             onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')" />
+        <div class="gallery-overlay"><span>Add your caption here</span></div>
+      </div>
+
+      <div class="gallery-item" data-animate="fade-up">
+        <img src="assets/photos/photo-3.jpg"
+             alt="Photo 3"
+             loading="lazy"
+             onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')" />
+        <div class="gallery-overlay"><span>Add your caption here</span></div>
+      </div>
+
+      <div class="gallery-item gallery-item--tall" data-animate="fade-up">
+        <img src="assets/photos/photo-4.jpg"
+             alt="Photo 4"
+             loading="lazy"
+             onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')" />
+        <div class="gallery-overlay"><span>Add your caption here</span></div>
+      </div>
+
+      <div class="gallery-item" data-animate="fade-up">
+        <img src="assets/photos/photo-5.jpg"
+             alt="Photo 5"
+             loading="lazy"
+             onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')" />
+        <div class="gallery-overlay"><span>Add your caption here</span></div>
+      </div>
+
+      <div class="gallery-item" data-animate="fade-up">
+        <img src="assets/photos/photo-6.jpg"
+             alt="Photo 6"
+             loading="lazy"
+             onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')" />
+        <div class="gallery-overlay"><span>Add your caption here</span></div>
+      </div>
+
+      <div class="gallery-item gallery-item--tall" data-animate="fade-up">
+        <img src="assets/photos/photo-7.jpg"
+             alt="Photo 7"
+             loading="lazy"
+             onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')" />
+        <div class="gallery-overlay"><span>Add your caption here</span></div>
+      </div>
+
+      <div class="gallery-item" data-animate="fade-up">
+        <img src="assets/photos/photo-8.jpg"
+             alt="Photo 8"
+             loading="lazy"
+             onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')" />
+        <div class="gallery-overlay"><span>Add your caption here</span></div>
+      </div>
+
+      <div class="gallery-item" data-animate="fade-up">
+        <img src="assets/photos/photo-9.jpg"
+             alt="Photo 9"
+             loading="lazy"
+             onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')" />
+        <div class="gallery-overlay"><span>Add your caption here</span></div>
+      </div>
+
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+      <button id="lightbox-close" aria-label="Close photo viewer">&times;</button>
+      <button id="lightbox-prev" aria-label="Previous photo">&#10094;</button>
+      <button id="lightbox-next" aria-label="Next photo">&#10095;</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption"></p>
+    </div>
+    <div id="lightbox-overlay"></div>
+  </section>
+
+  <!-- ===================== MEMORIES ===================== -->
+  <section id="memories" class="section-padding section-alt">
+    <div class="section-header">
+      <h2>My Favorite Memories</h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle">The moments I carry with me always.</p>
+    </div>
+
+    <!-- CUSTOMIZE: Replace each memory card with your own real memories.
+         Pick any emoji for the icon that feels right. -->
+    <div class="memories-grid">
+
+      <article class="memory-card" data-animate="fade-up">
+        <div class="memory-icon">&#127968;</div>
+        <h3>Sunday Mornings</h3>
+        <p>The smell of coffee, the sound of the radio, the two of you at the kitchen table. Safety always felt exactly like that.</p>
+      </article>
+
+      <article class="memory-card" data-animate="fade-up">
+        <div class="memory-icon">&#9978;</div>
+        <h3>The Family Trip</h3>
+        <p>Dad got us lost. Mom laughed so hard she cried. We were stuck in the rain. It was somehow the best day ever — and we talk about it still.</p>
+      </article>
+
+      <article class="memory-card" data-animate="fade-up">
+        <div class="memory-icon">&#127869;</div>
+        <h3>Dinner Together</h3>
+        <p>Every meal around the table: arguments over nothing, stories repeated for the hundredth time, laughing until someone choked. I&rsquo;d give anything to be back there.</p>
+      </article>
+
+      <article class="memory-card" data-animate="fade-up">
+        <div class="memory-icon">&#127926;</div>
+        <h3>Dancing in the Kitchen</h3>
+        <p>You thought no one was watching. I always was. You&rsquo;d slow-dance between the stove and the fridge, in no hurry at all. That image is one of the most beautiful things I&rsquo;ve ever seen.</p>
+      </article>
+
+      <article class="memory-card" data-animate="fade-up">
+        <div class="memory-icon">&#11088;</div>
+        <h3>The Quiet Moments</h3>
+        <p>You didn&rsquo;t always need words. Just sitting in the same room, reading, watching television, simply being together — there was so much love in that quiet.</p>
+      </article>
+
+      <article class="memory-card" data-animate="fade-up">
+        <div class="memory-icon">&#128140;</div>
+        <h3>How You Look at Each Other</h3>
+        <p>Even now, after all these years. There&rsquo;s still a warmth in your eyes when you look at one another that makes the whole room feel like home.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===================== LETTER ===================== -->
+  <section id="letter" class="section-padding">
+    <div class="section-header">
+      <h2>A Letter</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="letter-wrapper" data-animate="fade-up">
+      <div class="letter-paper">
+        <!-- CUSTOMIZE: Replace "Mom & Dad" with actual names if you like -->
+        <p class="letter-salutation">Dear Mom &amp; Dad,</p>
+
+        <!-- CUSTOMIZE: Replace all these paragraphs with your real, personal letter -->
+        <p>There are things I have known my whole life without ever being told: that home is wherever you are, that love is patient and stubborn and funny all at once, and that the two of you together are the best thing I have ever had the privilege of witnessing.</p>
+
+        <p>I have watched you hold hands across dinner tables, argue over the thermostat, and dance in the kitchen when you thought no one was watching. I was always watching. And every single time, I thought to myself: <em>that is what I want. That is what love is supposed to look like.</em></p>
+
+        <p>You never just told me what love means. You showed me, every day, in a thousand ordinary ways. In the way Dad still opens the door. In the way Mom still laughs at his jokes. In the way you still reach for each other without thinking.</p>
+
+        <p>Thank you. For everything you built. For everything you gave. For showing me that forever is not just a word people say at weddings &mdash; it&rsquo;s something you choose again, quietly, every single morning.</p>
+
+        <p>Happy Anniversary. I love you more than I know how to say.</p>
+
+        <p class="letter-closing">
+          With all my heart,<br />
+          <!-- CUSTOMIZE: Add your name here -->
+          <span class="letter-signature">[Your Name]</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="footer">
+    <div class="footer-hearts" aria-hidden="true">
+      <span>&#10084;</span><span>&#10084;</span><span>&#10084;</span>
+    </div>
+    <p class="footer-message">
+      Made with love, for the two people who taught me what love means.
+    </p>
+    <!-- CUSTOMIZE: Update with your parents' names -->
+    <p class="footer-names">Mom &amp; Dad &mdash; Together Forever</p>
+    <p class="footer-year">&copy; <span id="footer-year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
